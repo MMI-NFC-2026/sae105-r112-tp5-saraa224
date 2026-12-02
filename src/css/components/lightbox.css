@@ -12,3 +12,11 @@ img[data-full-img] {
   max-width: 90vw;
   max-height: 90vh;
 }
+#lightbox[open] {
+  animation: zoomIn 600ms;
+}
+@keyframes zoomIn {
+  from {
+    transform: scale(0.1);
+  }
+}
