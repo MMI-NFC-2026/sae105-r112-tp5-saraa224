@@ -29,3 +29,8 @@ dialog#lightbox::backdrop {
     opacity: 0;
   }
 }
+#lightbox img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+}
