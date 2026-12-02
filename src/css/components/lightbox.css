@@ -4,4 +4,11 @@
 img[data-full-img] {
   cursor: pointer;
 }
-
+#lightbox {
+  border: 3px solid midnightblue;
+  border-radius: 12px;
+  padding: 2rem;
+  background: white;
+  max-width: 90vw;
+  max-height: 90vh;
+}
