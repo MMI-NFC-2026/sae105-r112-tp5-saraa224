@@ -20,3 +20,12 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+dialog#lightbox::backdrop {
+  background: rgba(100, 60, 20, 0.5);
+  animation: fadeIn 3s;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
